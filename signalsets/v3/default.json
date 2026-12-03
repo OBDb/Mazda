@@ -2404,11 +2404,13 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "114A"}, "freq": 1,
   "signals": [
-    {"id": "MAZDA_IAT_V", "path": "Engine", "fmt": { "len": 16, "max": 65.535, "div": 1000, "unit": "volts" }, "name": "Intake air temp voltage"}
+    {"id": "MAZDA_IAT_V",     "path": "Engine", "fmt": { "len": 16, "max": 65.535, "div": 1000, "unit": "volts"  }, "name": "Intake air temp voltage"},
+    {"id": "MAZDA_IAT_V_RAW", "path": "Engine", "fmt": { "len": 16, "max": 65535,               "unit": "scalar" }, "name": "Intake air temp voltage, raw"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "114D"}, "freq": 1,
   "signals": [
-    {"id": "MAZDA_ECT_V", "path": "Engine", "fmt": { "len": 16, "max": 65.535, "div": 1000, "unit": "volts" }, "name": "Engine coolant temp voltage"}
+    {"id": "MAZDA_ECT_V",     "path": "Engine", "fmt": { "len": 16, "max": 65.535, "div": 1000, "unit": "volts"  }, "name": "Engine coolant temp voltage"},
+    {"id": "MAZDA_ECT_V_RAW", "path": "Engine", "fmt": { "len": 16, "max": 65535,               "unit": "scalar" }, "name": "Engine coolant temp voltage, raw"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "115F"}, "freq": 5,
   "signals": [
@@ -2424,8 +2426,9 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1169"}, "freq": 1,
   "signals": [
-    {"id": "MAZDA_TPCT",      "path": "Engine", "fmt": { "len": 16, "max": 1023,      "div": 64, "unit": "volts" }, "name": "Throttle position closed voltage"},
-    {"id": "MAZDA_MX_5_TPCT", "path": "Engine", "fmt": { "len": 16, "max": 1023.9843, "div": 64, "unit": "volts" }, "name": "Throttle position closed voltage"}
+    {"id": "MAZDA_TPCT",      "path": "Engine", "fmt": { "len": 16, "max": 1023,      "div": 64, "unit": "volts"  }, "name": "Throttle position closed voltage"},
+    {"id": "MAZDA_TPCT_RAW",  "path": "Engine", "fmt": { "len": 16, "max": 65535,                "unit": "scalar" }, "name": "Throttle position closed voltage, raw"},
+    {"id": "MAZDA_MX_5_TPCT", "path": "Engine", "fmt": { "len": 16, "max": 1023.9843, "div": 64, "unit": "volts"  }, "name": "Throttle position closed voltage"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "116B"}, "freq": 0.25,
   "signals": [
@@ -2449,7 +2452,8 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1177"}, "freq": 1,
   "signals": [
-    {"id": "MAZDA_MAF_V", "path": "Engine", "fmt": { "len": 16, "max": 65.535, "div": 1000, "unit": "volts" }, "name": "Mass air-flow voltage"}
+    {"id": "MAZDA_MAF_V",     "path": "Engine", "fmt": { "len": 16, "max": 65.535, "div": 1000, "unit": "volts"  }, "name": "Mass air-flow voltage"},
+    {"id": "MAZDA_MAF_V_RAW", "path": "Engine", "fmt": { "len": 16, "max": 65535,               "unit": "scalar" }, "name": "Mass air-flow voltage, raw"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "11B3"}, "freq": 0.25,
   "signals": [
@@ -2597,7 +2601,8 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "163E"}, "freq": 1,
   "signals": [
-    {"id": "MAZDA_O2S12_FT", "path": "Engine", "fmt": { "len": 16, "max": 799.98, "mul": 100, "div": 8192, "unit": "percent" }, "name": "Rear O2 sensor fuel trim"}
+    {"id": "MAZDA_O2S12_FT",     "path": "Engine", "fmt": { "len": 16, "max": 799.98, "mul": 100, "div": 8192, "unit": "percent" }, "name": "Rear O2 sensor fuel trim"},
+    {"id": "MAZDA_O2S12_FT_RAW", "path": "Engine", "fmt": { "len": 16, "max": 65535,                           "unit": "scalar"  }, "name": "Rear O2 sensor fuel trim, raw"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1672"}, "freq": 1,
   "signals": [
@@ -2625,7 +2630,8 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "16B3"}, "freq": 1,
   "signals": [
-    {"id": "MAZDA_BARO_V_V2", "path": "Engine", "fmt": { "len": 16, "max": 65.535, "div": 1000, "unit": "volts" }, "name": "BARO sensor voltage"}
+    {"id": "MAZDA_BARO_V_V2",     "path": "Engine", "fmt": { "len": 16, "max": 65.535, "div": 1000, "unit": "volts"  }, "name": "BARO sensor voltage"},
+    {"id": "MAZDA_BARO_V_V2_RAW", "path": "Engine", "fmt": { "len": 16, "max": 65535,               "unit": "scalar" }, "name": "BARO sensor voltage, raw"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "16C1"}, "freq": 1,
   "signals": [
@@ -2637,7 +2643,8 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "16CE"}, "freq": 1,
   "signals": [
-    {"id": "MAZDA_VT_DIFF", "path": "Engine", "fmt": { "len": 16, "max": 4095, "div": 16, "unit": "degrees" }, "name": "Valve timing error"}
+    {"id": "MAZDA_VT_DIFF",     "path": "Engine", "fmt": { "len": 16, "max": 4095,  "div": 16, "unit": "degrees" }, "name": "Valve timing error"},
+    {"id": "MAZDA_VT_DIFF_RAW", "path": "Engine", "fmt": { "len": 16, "max": 65535,            "unit": "scalar"  }, "name": "Valve timing error, raw"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "16CF"}, "freq": 1,
   "signals": [
