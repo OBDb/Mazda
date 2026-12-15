@@ -2162,6 +2162,10 @@
   "signals": [
     {"id": "MAZDA_GRILL_SHUTTER_POS", "path": "Engine", "fmt": { "len": 8, "max": 100, "mul": 100, "div": 255, "unit": "percent" }, "name": "Grill shutter position"}
   ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "0598"}, "freq": 1,
+  "signals": [
+    {"id": "MAZDA_RAW_7E0_0598", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Raw first byte of 7E0 22 0598", "description": "Captured to learn this reply's layout. Candidate: alternator duty cycle."}
+  ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "05AC"}, "freq": 1,
   "signals": [
     {"id": "MAZDA_PCM_CYL_1_KNK_COMB_PERF_CNT", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Knock counter, cylinder 1"}
@@ -2205,6 +2209,10 @@
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "064E"}, "freq": 1,
   "signals": [
     {"id": "MAZDA_LOW_SIDE_FUEL_RAIL_P", "path": "Fuel", "fmt": { "len": 16, "max": 32767, "div": 2, "unit": "kilopascal" }, "name": "Low side fuel rail pressure"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "0651"}, "freq": 1,
+  "signals": [
+    {"id": "MAZDA_RAW_7E0_0651", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Raw first byte of 7E0 22 0651", "description": "Captured to learn this reply's layout. Candidate: selected drive mode."}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "0700"}, "freq": 5,
   "signals": [
@@ -3130,6 +3138,10 @@
   "signals": [
     {"id": "MAZDA_FUEL_PMP_LOW_P_SIDE", "path": "Fuel", "fmt": { "len": 16, "max": 655, "div": 100, "unit": "percent" }, "name": "Fuel pump low pressure side duty cycle"}
   ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "F403"}, "freq": 1,
+  "signals": [
+    {"id": "MAZDA_FUEL_SYS_1", "path": "Fuel", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Fuel system 1 status"}
+  ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "F404"}, "freq": 1,
   "signals": [
     {"id": "MAZDA_ENG_LOAD_PCT", "path": "Engine", "fmt": { "len": 8, "max": 100, "mul": 100, "div": 255, "unit": "percent" }, "name": "Engine load",     "suggestedMetric": "engineLoad"},
@@ -3186,7 +3198,8 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "F423"}, "freq": 1,
   "signals": [
-    {"id": "MAZDA_FUEL_P", "path": "Fuel", "fmt": { "len": 16, "max": 6553500, "mul": 100, "unit": "unknown" }, "name": "Fuel pressure"}
+    {"id": "MAZDA_FUEL_P", "path": "Fuel", "fmt": { "len": 16, "max": 6553500, "mul": 100, "unit": "unknown"    }, "name": "Fuel pressure"},
+    {"id": "MAZDA_FRP_G",  "path": "Fuel", "fmt": { "len": 16, "max": 655350,  "mul": 10,  "unit": "kilopascal" }, "name": "Fuel rail gauge pressure"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "F42C"}, "freq": 1,
   "signals": [
@@ -3294,6 +3307,11 @@
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "F48B"}, "freq": 1,
   "signals": [
     {"id": "MAZDA_DPF_REGEN_STAT_F48B", "path": "Engine", "fmt": { "len": 16, "max": 6553, "div": 10, "unit": "scalar" }, "name": "Diesel particulate filter regeneration status"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "F49D"}, "freq": 1,
+  "signals": [
+    {"id": "MAZDA_FUEL_RATE",  "path": "Fuel", "fmt": {           "len": 16, "max": 1310.7, "div": 50, "unit": "gramsPerSecond" }, "name": "Engine fuel rate"},
+    {"id": "MAZDA_VFUEL_RATE", "path": "Fuel", "fmt": {"bix": 16, "len": 16, "max": 1310.7, "div": 50, "unit": "gramsPerSecond" }, "name": "Vehicle fuel rate"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "F4A6"}, "freq": 30,
   "signals": [
